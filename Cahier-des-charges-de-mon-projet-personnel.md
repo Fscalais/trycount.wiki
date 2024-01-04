@@ -45,7 +45,7 @@ Le projet sera développé en utilisant le langage de programmation Python.
 
 ## 5. Planification Agile
 
-Objectif du Projet : (Définir brièvement l'objectif de votre projet personnel)
+Le projet suivra une méthodologie de développement agile, permettant des itérations et des ajustements continus.
 
 Phase 1 - Conception et Développement Initial
 Semaines 1-2 : Clarification des objectifs, conception initiale, développement des fonctionnalités de base.
